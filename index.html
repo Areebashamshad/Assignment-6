@@ -1,11 +1,92 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meditate Remainder</title>
+    <title>Meditation Reminder Timer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <div class="container">
+
+        <div class="card">
+
+            <h2>What time would you<br>
+                like to ?</h2>
+
+            <p class="description">
+                Any time you can choose.....
+            </p>
+
+            <div class="time-picker">
+
+                <select id="hour">
+                    <option>9</option>
+                    <option>10</option>
+                    <option selected>11</option>
+                    <option>12</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                </select>
+
+                <select id="minute">
+                    <option>00</option>
+                    <option>15</option>
+                    <option selected>30</option>
+                    <option>45</option>
+                </select>
+
+                <select id="ampm">
+                    <option selected>AM</option>
+                    <option>PM</option>
+                </select>
+
+            </div>
+
+            <h2 class="day-heading">
+                Which day would you<br>
+                like to ?
+            </h2>
+
+            <p class="description">
+                Everyday is the best day.......
+            </p>
+
+            <div class="days">
+
+                <button class="day active" data-day="Sunday">SU</button>
+                <button class="day active" data-day="Monday">M</button>
+                <button class="day active" data-day="Tuesday">T</button>
+                <button class="day active" data-day="Wednesday">W</button>
+                <button class="day" data-day="Thursday">TH</button>
+                <button class="day" data-day="Friday">F</button>
+                <button class="day active" data-day="Saturday">S</button>
+
+            </div>
+
+            <button class="save-btn" id="saveBtn">
+                SAVE
+            </button>
+
+            <button class="no-thanks" id="noThanks">
+                NO THANKS
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
 </body>
 </html>
